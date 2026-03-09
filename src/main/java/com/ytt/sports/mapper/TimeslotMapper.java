@@ -1,0 +1,9 @@
+package com.ytt.sports.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.ytt.sports.entity.Timeslot;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface TimeslotMapper extends BaseMapper<Timeslot> {
+}

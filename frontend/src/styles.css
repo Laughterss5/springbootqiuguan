@@ -1,0 +1,272 @@
+:root {
+  /* Colors */
+  --primary: #1890ff;
+  --success: #52c41a;
+  --warning: #faad14;
+  --error: #f5222d;
+  --gray-1: #fafafa;
+  --gray-2: #f5f5f5;
+  --gray-3: #d9d9d9;
+  --gray-4: #bfbfbf;
+  --gray-5: #8c8c8c;
+  --gray-6: #595959;
+  --gray-7: #434343;
+  --gray-8: #262626;
+  --gray-9: #1f1f1f;
+  --gray-10: #141414;
+  --text-dark: #1f2937;
+  --text-light: #e5e7eb;
+  /* Spacing (8px scale) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  /* Typography */
+  --font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  --h1: 28px;
+  --h2: 24px;
+  --h3: 20px;
+  --h4: 18px;
+  --h5: 16px;
+  --h6: 14px;
+  --body: 14px;
+  --caption: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+}
+
+.el-aside {
+  background: #ffffff;
+  color: var(--text-dark);
+  border-right: 1px solid #e5e7eb;
+}
+
+.el-main {
+  background: #ffffff;
+  color: var(--text-dark);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-2);
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: .4px;
+}
+
+.brand-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #22d3ee, #a78bfa);
+  box-shadow: 0 0 20px rgba(167, 139, 250, .4);
+}
+
+.nav a {
+  color: #374151;
+  margin-left: var(--space-2);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-2);
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.kbd {
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(148, 163, 184, .3);
+  color: #93c5fd;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 64px);
+}
+
+/* 24-column grid helpers */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -8px;
+  margin-right: -8px;
+}
+
+[class^="col-"] {
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.col-24 {
+  flex: 0 0 100%;
+  max-width: 100%
+}
+
+.col-12 {
+  flex: 0 0 50%;
+  max-width: 50%
+}
+
+.col-8 {
+  flex: 0 0 33.333%;
+  max-width: 33.333%
+}
+
+.col-6 {
+  flex: 0 0 25%;
+  max-width: 25%
+}
+
+.col-4 {
+  flex: 0 0 16.666%;
+  max-width: 16.666%
+}
+
+/* Buttons and inputs interactions */
+.el-button--primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.el-button--primary:hover {
+  filter: brightness(1.05);
+}
+
+.el-button--primary:active {
+  transform: translateY(1px);
+}
+
+.el-button:hover {
+  filter: brightness(1.05);
+}
+
+.el-button:active {
+  transform: translateY(1px);
+}
+
+.el-input__wrapper {
+  transition: box-shadow .2s, transform .1s;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, .3);
+  transform: translateY(-1px);
+}
+
+/* Page transitions */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity .25s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* Skeleton */
+.skeleton-line {
+  height: 12px;
+  background: linear-gradient(90deg, var(--gray-2) 25%, var(--gray-3) 50%, var(--gray-2) 75%);
+  border-radius: 6px;
+  animation: shimmer 1.4s infinite;
+}
+
+.skeleton-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, var(--gray-2) 25%, var(--gray-3) 50%, var(--gray-2) 75%);
+  animation: shimmer 1.4s infinite;
+}
+
+/* Dialog internal scroll */
+.el-dialog__body {
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.el-dialog {
+  overflow: visible;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0
+  }
+
+  100% {
+    background-position: 200px 0
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: var(--space-1);
+  }
+
+  .el-aside {
+    display: none;
+  }
+
+  .el-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+}
+
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1280px;
+  }
+}
