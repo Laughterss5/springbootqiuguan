@@ -81,7 +81,8 @@ public class AuthController {
     String sig = md5(id + CAPTCHA_SECRET + ts);
     java.util.HashMap<String, String> m = new java.util.HashMap<>();
     m.put("id", id);
-    m.put("data", renderSvgDataUrl(code));
+    // Use PNG captcha instead of SVG for better compatibility and security
+    m.put("image", renderBase64(code));
     m.put("ts", String.valueOf(ts));
     m.put("sig", sig);
     return m;

@@ -1,5 +1,9 @@
 <template>
   <div class="login-container">
+    <div style="position:absolute; top:40px; text-align:center; width:100%">
+      <div style="font-size:36px; font-weight:800; color:#333; margin-bottom:12px; letter-spacing:2px">球馆预约管理系统</div>
+      <div style="font-size:18px; color:#666; font-weight:500">让运动更简单，让管理更高效</div>
+    </div>
     <div class="login-card">
       <!-- 左侧：广告/二维码区 -->
       <div class="card-left">
@@ -221,20 +225,21 @@ const onRegister = async () => {
 .login-container {
   height: 100vh;
   width: 100vw;
-  background-color: #f0f2f5;
+  background-image: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .login-card {
-  width: 800px;
-  height: 480px;
-  background: #fff;
-  border-radius: 4px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  width: 900px;
+  height: 520px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
   display: flex;
   overflow: hidden;
+  backdrop-filter: blur(10px);
 }
 
 .card-left {
